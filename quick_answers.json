@@ -1,0 +1,194 @@
+{
+  "version": 1,
+  "answers": [
+    {
+      "id": "post_job",
+      "questions": [
+        "How do I post a job for engineering students?",
+        "How do I post a job?",
+        "How can an employer post jobs for engineering students?",
+        "How can I post a job at Penn State?"
+      ],
+      "answer": "Post your opening through Nittany Lion Careers: select Employers, register your organization if needed, and use the Jobs tab once your account is approved [1]. For help, contact recruiting@engr.psu.edu [1].",
+      "sources": [
+        {
+          "title": "Posting Jobs \u2014 Employers",
+          "url": "https://career.engr.psu.edu/employers/posting-jobs.aspx",
+          "summary": "Employers post jobs through Nittany Lion Careers. Select Employers and register an account; approved employers post through the Jobs tab. The office lists recruiting@engr.psu.edu for posting questions."
+        }
+      ],
+      "reviewed_on": "2026-12-04",
+      "review_days": 30
+    },
+    {
+      "id": "career_fair",
+      "questions": [
+        "How do I attend a career fair?",
+        "Is there a college of engineering career fair?",
+        "How can my company attend an engineering career fair?",
+        "How do I register for an engineering career fair?"
+      ],
+      "answer": "For employer participation, start with the College of Engineering employer recruiting page [1]. Yes\u2014the college offers an Engineering Career Fair through Engineering Career Week; use its employer page for registration, dates, and fees [2].",
+      "sources": [
+        {
+          "title": "Recruiting at Penn State Engineering \u2014 Employers",
+          "url": "https://career.engr.psu.edu/employers/index.aspx",
+          "summary": "The employer page explains job posting, interviewing, recruiting events, and college recruiting support. Recruiting questions go to recruiting@engr.psu.edu."
+        },
+        {
+          "title": "Engineering Career Week \u2014 Employers",
+          "url": "https://career.engr.psu.edu/ecw/employers/index.aspx",
+          "summary": "Engineering Career Week includes an Engineering Career Fair. The employer page links to registration and lists event dates, fees and arrangements."
+        }
+      ],
+      "reviewed_on": "2026-12-04",
+      "review_days": 30
+    },
+    {
+      "id": "fair_dates",
+      "questions": [
+        "When are the engineering career fairs?"
+      ],
+      "answer": "The Engineering Career Week employer page lists the Engineering Career Fair schedule and registration information; check that page for the current dates and fees [1]. For other university-wide and departmental recruiting events, start with the employer event guide [2].",
+      "sources": [
+        {
+          "title": "Engineering Career Week \u2014 Employers",
+          "url": "https://career.engr.psu.edu/ecw/employers/index.aspx",
+          "summary": "Engineering Career Week includes an Engineering Career Fair. The employer page links to registration and lists event dates, fees and arrangements."
+        },
+        {
+          "title": "Types of Career Events \u2014 Employers",
+          "url": "https://career.engr.psu.edu/employers/types-of-events.aspx",
+          "summary": "The employer event guide describes university-wide fairs, engineering and departmental recruiting events, and custom employer information sessions."
+        }
+      ],
+      "reviewed_on": "2026-12-04",
+      "review_days": 30
+    },
+    {
+      "id": "info_session",
+      "questions": [
+        "How do I host an information session?",
+        "How do I host an info session?",
+        "How can my company host an information session?"
+      ],
+      "answer": "To arrange an employer information session, contact the Recruiting Manager and provide your proposed format, event overview, date, times, and target degree levels or majors [1]. The employer recruiting contact is recruiting@engr.psu.edu [2].",
+      "sources": [
+        {
+          "title": "Types of Career Events \u2014 Employers",
+          "url": "https://career.engr.psu.edu/employers/types-of-events.aspx",
+          "summary": "Employers can arrange custom information sessions with the Recruiting Manager, specifying format, overview, date, times, and intended degree levels and majors."
+        },
+        {
+          "title": "Recruiting at Penn State Engineering \u2014 Employers",
+          "url": "https://career.engr.psu.edu/employers/index.aspx",
+          "summary": "The employer page explains job posting, interviewing, recruiting events, and college recruiting support. Recruiting questions go to recruiting@engr.psu.edu."
+        }
+      ],
+      "reviewed_on": "2026-12-04",
+      "review_days": 30
+    },
+    {
+      "id": "recruiting",
+      "questions": [
+        "How can my company recruit at Penn State?",
+        "How do I start recruiting at Penn State?"
+      ],
+      "answer": "Start with the College of Engineering employer page for job postings, interviews, and recruiting events [1]. For an information session, use the employer custom-event instructions [2].",
+      "sources": [
+        {
+          "title": "Recruiting at Penn State Engineering \u2014 Employers",
+          "url": "https://career.engr.psu.edu/employers/index.aspx",
+          "summary": "The employer page explains job posting, interviewing, recruiting events, and college recruiting support. Recruiting questions go to recruiting@engr.psu.edu."
+        },
+        {
+          "title": "Types of Career Events \u2014 Employers",
+          "url": "https://career.engr.psu.edu/employers/types-of-events.aspx",
+          "summary": "Employers can arrange custom information sessions with the Recruiting Manager, specifying format, overview, date, times, and intended degree levels and majors."
+        }
+      ],
+      "reviewed_on": "2026-12-04",
+      "review_days": 30
+    },
+    {
+      "id": "capstone",
+      "questions": [
+        "How can my company sponsor a capstone project?"
+      ],
+      "answer": "Start with the Learning Factory sponsor page, which lists senior capstone design project sponsorship and other ways to participate [1]. For sponsorship guidance, the page lists Jesse Torba at jjt5008@psu.edu [1].",
+      "sources": [
+        {
+          "title": "Learning Factory \u2014 Sponsors",
+          "url": "https://lf.psu.edu/sponsors/",
+          "summary": "The Learning Factory supports senior capstone design project sponsorship and lists Jesse Torba (jjt5008@psu.edu) for companies seeking to get involved."
+        }
+      ],
+      "reviewed_on": "2026-12-04",
+      "review_days": 30
+    },
+    {
+      "id": "research",
+      "questions": [
+        "Who do I contact about a research partnership?"
+      ],
+      "answer": "Start with the College of Engineering Partnership Opportunities page to identify a relevant research area and partnership route [1]. It links to research areas and industry-sponsored opportunities; use the relevant program page to find its contact [1].",
+      "sources": [
+        {
+          "title": "Partnership Opportunities",
+          "url": "https://www.engr.psu.edu/partnership-opportunities/index.aspx",
+          "summary": "The college partnership page directs organizations to research areas and industry-sponsored educational and sponsorship opportunities."
+        }
+      ],
+      "reviewed_on": "2026-12-04",
+      "review_days": 30
+    },
+    {
+      "id": "organizations",
+      "questions": [
+        "How can we sponsor an engineering student organization?"
+      ],
+      "answer": "Find the organization in the college\u2019s Engineering Student Organizations directory, then follow its Discover link to contact the group about sponsorship [1].",
+      "sources": [
+        {
+          "title": "Engineering Student Organizations",
+          "url": "https://www.engr.psu.edu/academics/organizations.aspx",
+          "summary": "The college lists engineering student organizations and directs readers to contact them through the linked Discover website."
+        }
+      ],
+      "reviewed_on": "2026-12-04",
+      "review_days": 30
+    },
+    {
+      "id": "giving",
+      "questions": [
+        "How can our company make a gift to the College of Engineering?"
+      ],
+      "answer": "Use the College of Engineering giving page and its Give today link to begin making a gift [1].",
+      "sources": [
+        {
+          "title": "Giving to Penn State Engineering",
+          "url": "https://www.engr.psu.edu/giving/index.aspx",
+          "summary": "The College of Engineering giving page provides a Give today link."
+        }
+      ],
+      "reviewed_on": "2026-12-04",
+      "review_days": 30
+    },
+    {
+      "id": "education",
+      "questions": [
+        "Does Penn State offer continuing education for our engineers?"
+      ],
+      "answer": "The College of Engineering Partnership Opportunities page provides a Continuing Education link for organizations exploring employee education [1]. Follow that link to review the available options [1].",
+      "sources": [
+        {
+          "title": "Partnership Opportunities \u2014 Continuing Education",
+          "url": "https://www.engr.psu.edu/partnership-opportunities/index.aspx",
+          "summary": "The college partnership page includes a Continuing Education resource link."
+        }
+      ],
+      "reviewed_on": "2026-12-04",
+      "review_days": 30
+    }
+  ]
+}

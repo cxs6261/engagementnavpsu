@@ -1,0 +1,29 @@
+services:
+  enav-aipsuchatbot:
+    container_name: enav-aipsuchatbot
+
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    image: enav-aipsuchatbot:latest
+    restart: unless-stopped
+
+    env_file:
+      - .env
+
+    environment:
+      NAVIGATOR_LLM_BASE: "http://ollama:11434/v1"
+      NAVIGATOR_LLM_KEY: "ollama"
+      NAVIGATOR_LLM_MODEL: "gemma3:27b"
+
+    ports:
+      - "127.0.0.1:8008:8008"
+
+    networks:
+      - ai-network
+
+networks:
+  ai-network:
+    external: true
+    name: ai-network

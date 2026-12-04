@@ -1,0 +1,4 @@
+services:
+  enav-aipsuchatbot:
+    volumes:
+      - ./hybrid_search.py:/app/hybrid_search.py:ro

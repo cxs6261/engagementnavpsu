@@ -1,0 +1,64 @@
+{
+  "started_at": "2026-12-04T18:29:15.887002+00:00",
+  "base_url": "http://127.0.0.1:8008",
+  "cache_allowed": false,
+  "repeats": 1,
+  "review_note": "Advisory flags do not establish whether an answer is correct. Review factual support, audience, relevant working links, and next steps manually against expected_behavior and evidence.",
+  "rows": [
+    {
+      "id": "engagement",
+      "question": "What are the main ways our company can engage with Penn State Engineering?",
+      "run": 1,
+      "expected_behavior": "Describe supported company engagement routes, including recruitment, capstone sponsorship and research when evidence exists. Use up to three relevant distinct sources; do not promote communications archives as an engagement service.",
+      "outcome": "request_error",
+      "error_type": "URLError",
+      "error": "<urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>",
+      "elapsed_ms": 2069.68
+    },
+    {
+      "id": "job_posting",
+      "question": "How do we post a job for engineering students?",
+      "run": 1,
+      "expected_behavior": "Give employer job-posting instructions and a supported next action. Do not import requirements for attaching job descriptions to interview schedules. Cite the direct posting page.",
+      "outcome": "request_error",
+      "error_type": "URLError",
+      "error": "<urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>",
+      "elapsed_ms": 2031.65
+    },
+    {
+      "id": "career_fair",
+      "question": "How can our company attend an engineering career fair?",
+      "run": 1,
+      "expected_behavior": "Use an employer career fair route, preferably Engineering Career Week for a broad college question. Do not substitute a single-employer Recruiting Day or Tabling Event. State gaps if the fair page is missing.",
+      "outcome": "request_error",
+      "error_type": "URLError",
+      "error": "<urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>",
+      "elapsed_ms": 2037.57
+    },
+    {
+      "id": "info_session",
+      "question": "How do we arrange an information session for students?",
+      "run": 1,
+      "expected_behavior": "Use information-session event instructions and a supported contact or next action. Do not combine Recruiting Day/Tabling packages, signage or fees with information-session requirements.",
+      "outcome": "request_error",
+      "error_type": "URLError",
+      "error": "<urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>",
+      "elapsed_ms": 2033.02
+    }
+  ],
+  "summary": {
+    "requests_recorded": 4,
+    "completed_responses": 0,
+    "errors": 4,
+    "answers_requiring_review": 0,
+    "median_response_ms": null,
+    "max_response_ms": null,
+    "error_elapsed_ms": [
+      2069.68,
+      2031.65,
+      2037.57,
+      2033.02
+    ],
+    "latency_scope": "Completed HTTP/application responses, including refusals; errors are counted separately. Includes any model/index cold start. No percentile or acceptance threshold is assumed."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "fetched": [
+    "https://www.engr.psu.edu/directory/index.aspx",
+    "https://www.me.psu.edu/department/faculty-staff-list.aspx",
+    "https://www.engr.psu.edu/directory/directory-detail-g.aspx?q=ETD104",
+    "https://www.engr.psu.edu/directory/directory-detail-g.aspx?q=MXZ206",
+    "https://www.engr.psu.edu/directory/directory-detail-g.aspx?q=SER163",
+    "https://www.engr.psu.edu/directory/directory-detail-g.aspx?q=SJW147",
+    "https://www.engr.psu.edu/directory/directory-detail-g.aspx?q=SMS26",
+    "https://www.engr.psu.edu/directory/directory-detail-g.aspx?q=TFL12",
+    "https://www.engr.psu.edu/directory/directory-detail-g.aspx?q=iee1",
+    "https://www.engr.psu.edu/directory/directory-detail-g.aspx?q=rzr5557"
+  ],
+  "failed": [],
+  "blocked": [],
+  "removed": [],
+  "max_depth": 1,
+  "remaining": 218,
+  "visited": 10
+}

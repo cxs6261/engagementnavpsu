@@ -1,0 +1,5 @@
+services:
+  enav-aipsuchatbot:
+    volumes:
+      - ./answer.py:/app/answer.py:ro
+      - ./app.html:/app/app.html:ro
